@@ -1,20 +1,20 @@
 # saudeviral
 
-[![saudeviral — Health Radar](guia/assets/banner-en.jpg)](https://inematds.github.io/saudeviral/guia/en/)
+[![saudeviral — Health Radar](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## What it is
 
-saudeviral is a system that, on its own, makes short videos (9:16) about what Brazil's biggest health influencers said in their videos: the doctors, nutritionists and psychologists with the largest audiences. It watches the YouTube videos through transcription, picks out the facts, numbers and controversies, and builds a video with big animated numbers, the source of every data point on screen and Nei commenting (avatar). Everything is reported and attributed, and anything without medical consensus gets a "NO CONSENSUS" stamp. It does not replace a medical consultation. It runs on a computer with a GPU, using the Claude Code and HeyGen subscriptions. It is the sibling of [finviral](https://github.com/inematds/finviral) (same engine, different topic).
+saudeviral is a system that, on its own, makes short videos (9:16) about what Brazil's biggest health influencers said in their videos: the doctors, nutritionists and psychologists with the largest audiences. It watches the YouTube videos through transcription, picks out the facts, numbers and controversies, and builds a video with big animated numbers, the source of every data point on screen and Nei commenting (avatar). Everything is reported and attributed, and anything without medical consensus gets a "NO CONSENSUS" stamp. It does not replace a medical consultation. It runs on a computer with a GPU, using the Claude Code and HeyGen subscriptions. It is the sibling of [finviral](https://github.com/linnoff88-dev/finviral) (same engine, different topic).
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://inematds.github.io/saudeviral/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
 
 ## How it works
 
-1. **Collection:** lists the videos of the channels in `canais.json` (metadata only, yt-dlp), downloads the audio and transcribes it locally (inemavox, Whisper large-v3).
+1. **Collection:** lists the videos of the channels in `canais.json` (metadata only, yt-dlp), downloads the audio and transcribes it locally (ARCKHÉvox, Whisper large-v3).
 2. **Script:** `claude -p` (subscription, no API) reads the transcripts and writes three files:
    - `base.md`: each fact or number, who said it, the video and the literal excerpt;
    - `roteiro.json`: lines and visuals;
@@ -63,12 +63,12 @@ If another established, licensed and trustworthy health professional stands out,
 - Treatments without scientific consensus get the "NO CONSENSUS" stamp or are left out.
 - Politics: attributed, no sides taken.
 - "Does not replace a medical consultation" in every video.
-- Spoken in Nei's tone ("você", formal "you"), with numbers and years written out. Ending: comment hook and the AI agent management CTA at inema.club.
+- Spoken in Nei's tone ("você", formal "you"), with numbers and years written out. Ending: comment hook and the AI agent management CTA at ARCKHÉ AI.
 
 ## Requirements
 
 - yt-dlp
-- inemavox (`~/projetos/inemavox`)
+- ARCKHÉvox (`~/projetos/ARCKHÉvox`)
 - cardshorts (Chatterbox voice `nei`)
 - Node with Playwright (`motor/node_modules` → link to eventosextremospub's)
 - ffmpeg

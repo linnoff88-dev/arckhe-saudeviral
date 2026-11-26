@@ -1,9 +1,9 @@
 {
- "marca": "INEMA · RADAR SAÚDE",
+ "marca": "ARCKHÉ · RADAR SAÚDE",
  "selo": "YOUTUBE · 08/10",
  "avatar": {
   "img": "img/avatar-teste.jpg",
-  "tag": "<b>NEI MALDANER</b> · INEMA"
+  "tag": "<b>NEI MALDANER</b> · ARCKHÉ"
  },
  "hero": "<div class=\"dt\">10/10/2026 · SÁBADO</div><div class=\"t1\">SAÚDE NO YOUTUBE</div><div class=\"t2\">1 TRILHêO</div><div class=\"t3\">DE VIEWS EM VÍDEOS DE SAÚDE</div><div class=\"t4\">O que os maiores influenciadores de saúde do Brasil publicaram nos últimos dias</div><div class=\"rostos\"><div style=\"background-image:url('img/r6hOqxcyTHk.jpg')\"></div><div style=\"background-image:url('img/AFTZx1MSM4Q.jpg')\"></div><div style=\"background-image:url('img/OBJcIm9__RE.jpg')\"></div></div>",
  "falas": [
@@ -163,22 +163,22 @@
   {
    "id": "f7",
    "fundo": "img/cta.jpg",
-   "fala": "A saúde já mora no vídeo, e a inteligência artificial vem junto. Te prepara pra gestêo de agentes de IA: curso gratuito no inema ponto club.",
+   "fala": "A saúde já mora no vídeo, e a inteligência artificial vem junto. Te prepara pra gestêo de agentes de IA: curso gratuito no ARCKHÉ ponto club.",
    "hero": "<div class=\"t1\" style=\"font-size:96px\">GESTêO DE</div><div class=\"t5\">AGENTES DE IA</div><img class=\"arte\" src=\"img/cta.jpg\">",
    "caixa": {
     "tipo": "cta",
-    "a": "INEMA.CLUB",
+    "a": "ARCKHÉ AI",
     "b": "Curso gratuito: gestêo de agentes de IA. Manda pra quem vive no YouTube.",
     "em": "gestêo"
    },
-   "fonte": "<b>inema.club</b> · cursos gratuitos de tecnologia e IA",
+   "fonte": "<b>ARCKHÉ AI</b> · cursos gratuitos de tecnologia e IA",
    "destaque": [
     "inteligência",
     "artificial",
     "gestêo",
     "agentes",
     "gratuito",
-    "inema"
+    "ARCKHÉ"
    ],
    "limpa": true
   }

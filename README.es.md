@@ -1,20 +1,20 @@
 # saudeviral
 
-[![saudeviral — Radar Salud](guia/assets/banner-es.jpg)](https://inematds.github.io/saudeviral/guia/es/)
+[![saudeviral — Radar Salud](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## Qué es
 
-saudeviral es un sistema que hace, solo, videos cortos (9:16) sobre lo que dijeron en sus videos los mayores influencers de salud de Brasil: los médicos, nutricionistas y psicólogos con mayor audiencia. Mira los videos de YouTube mediante transcripción, separa los hechos, los números y las polémicas, y arma un video con números grandes animados, la fuente de cada dato en pantalla y Nei comentando (avatar). Todo se relata y se atribuye, y lo que no tiene consenso en la medicina sale con el sello "SIN CONSENSO". No sustituye una consulta médica. Corre en una computadora con GPU, con las suscripciones de Claude Code y HeyGen. Es el hermano de [finviral](https://github.com/inematds/finviral) (el mismo motor, otro tema).
+saudeviral es un sistema que hace, solo, videos cortos (9:16) sobre lo que dijeron en sus videos los mayores influencers de salud de Brasil: los médicos, nutricionistas y psicólogos con mayor audiencia. Mira los videos de YouTube mediante transcripción, separa los hechos, los números y las polémicas, y arma un video con números grandes animados, la fuente de cada dato en pantalla y Nei comentando (avatar). Todo se relata y se atribuye, y lo que no tiene consenso en la medicina sale con el sello "SIN CONSENSO". No sustituye una consulta médica. Corre en una computadora con GPU, con las suscripciones de Claude Code y HeyGen. Es el hermano de [finviral](https://github.com/linnoff88-dev/finviral) (el mismo motor, otro tema).
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/saudeviral/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
 
 ## Cómo funciona
 
-1. **Recolección:** lista los videos de los canales de `canais.json` (solo metadatos, yt-dlp), descarga el audio y lo transcribe localmente (inemavox, Whisper large-v3).
+1. **Recolección:** lista los videos de los canales de `canais.json` (solo metadatos, yt-dlp), descarga el audio y lo transcribe localmente (ARCKHÉvox, Whisper large-v3).
 2. **Guion:** `claude -p` (suscripción, sin API) lee las transcripciones y graba tres archivos:
    - `base.md`: cada hecho o número, quién lo dijo, el video y el fragmento literal;
    - `roteiro.json`: falas y visuales;
@@ -63,12 +63,12 @@ Si se destaca otro profesional de salud consolidado, con registro y confiable, e
 - Un tratamiento sin consenso científico lleva el sello "SIN CONSENSO" o queda fuera.
 - Política: atribuida, sin tomar partido.
 - "No sustituye una consulta médica" en todo video.
-- Habla en el tono de Nei ("você", "usted"), con números y años escritos con letras. Cierre: gancho de comentario y CTA de gestión de agentes de IA en inema.club.
+- Habla en el tono de Nei ("você", "usted"), con números y años escritos con letras. Cierre: gancho de comentario y CTA de gestión de agentes de IA en ARCKHÉ AI.
 
 ## Requisitos
 
 - yt-dlp
-- inemavox (`~/projetos/inemavox`)
+- ARCKHÉvox (`~/projetos/ARCKHÉvox`)
 - cardshorts (voz Chatterbox `nei`)
 - Node con Playwright (`motor/node_modules` → enlace al de eventosextremospub)
 - ffmpeg

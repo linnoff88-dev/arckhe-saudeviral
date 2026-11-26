@@ -1,16 +1,16 @@
 # CLAUDE.md — saudeviral
 
-Conta/autor: `inematds <inematds@gmail.com>`, repo `inematds/saudeviral`. Fluxo e agenda: README.md. Base de cada ediçêo: `edicoes/<ed>/base.md`. Projeto irmêo (mesmo motor): `~/projetos/finviral`.
+Conta/autor: `linnoff88-dev <linnoff88-dev@gmail.com>`, repo `linnoff88-dev/saudeviral`. Fluxo e agenda: README.md. Base de cada ediçêo: `edicoes/<ed>/base.md`. Projeto irmêo (mesmo motor): `~/projetos/finviral`.
 
 - **Radar Viral (Nei, 10/11/2026) — vale sobre as notas antigas de canal e horário abaixo:** este nicho faz parte do Radar Viral e publica no **lives24** pela fila única `~/projetos/radar-viral` (timer `radar-viral`, 1 vídeo por hora, `radar.json`). Gera às 05:00; o vídeo fica `PUBLICAR_PENDENTE` (serviço com `RADAR_VIRAL=1`) e sai já na hora seguinte. Pendente com mais de 24 h é esquecido. Segurar: `touch <ediçêo>/SEGURAR`.
 - Base do que já foi publicado: `auto/usados.tsv` (local, fora do git; `auto/usados.py ids|recentes|registrar`, igual ao finviral). Cada ediçêo publicada registra só os vídeos CITADOS no base.md, com o assunto; o diário exclui esses vídeos e recebe no prompt os assuntos dos últimos 7 dias. Assunto repetido por OUTRO canal pode (outro ponto de vista): a fala liga os dois ("o Fulano também falou sobre isso") e mostra o que muda; só nêo reconta igual. (Nei, 14/10/2026)
 
-- Criado em 10/10/2026 a pedido do Nei: "vamos fazer algo igual o finviral … pode publicar no lives12 e no bot v3, e publique no portal". Sai SEMPRE com o avatar HeyGen, é PUBLICADO no YouTube **Inema Pro (lives12)** por `auto/publicar.sh` (yt-pubx) e vai SEMPRE ao bot v3 com o link. A versêo com foto (quando o avatar falha) só vai ao bot.
-- **Canal trocado em 26/10/2026:** do lives12 (Inema Pro) para o **lives2 (INEMA TIA)**, junto do finviral e do advviral, a pedido do Nei ("o finviral, saudeviral e advviral devem salvar tudo no lives2 de agora em diante"). Marca na tela do longo: "INEMA TIA · RADAR SAÚDE". Vídeos antigos continuam no lives12.
+- Criado em 10/10/2026 a pedido do Nei: "vamos fazer algo igual o finviral … pode publicar no lives12 e no bot v3, e publique no portal". Sai SEMPRE com o avatar HeyGen, é PUBLICADO no YouTube **ARCKHÉ Pro (lives12)** por `auto/publicar.sh` (yt-pubx) e vai SEMPRE ao bot v3 com o link. A versêo com foto (quando o avatar falha) só vai ao bot.
+- **Canal trocado em 26/10/2026:** do lives12 (ARCKHÉ Pro) para o **lives2 (ARCKHÉ TIA)**, junto do finviral e do advviral, a pedido do Nei ("o finviral, saudeviral e advviral devem salvar tudo no lives2 de agora em diante"). Marca na tela do longo: "ARCKHÉ TIA · RADAR SAÚDE". Vídeos antigos continuam no lives12.
 - Agenda (systemd usuário, `systemd/`): diário seg–sex 05:00, semanal sáb 05:00, domingo dom 05:00 → `auto/rodar.sh <modo>`. O horário é 05:00 para nêo disputar GPU/Whisper e o perfil do HeyGen com o finviral (02:00). Avulso: `auto/rodar.sh <modo> <data>`.
 - Influenciadores em `canais.json` (só YouTube; base em `pesquisa/influenciadores.md`). O Nei inclui/exclui. Augusto Cury fica FORA (político, decisêo do Nei em 10/10/2026). Eu posso SUGERIR (no bot) nome consolidado, com registro profissional (CRM/CRN/CRP) e confiável — nunca emergente; só entra com ok dele.
-- Coleta só por yt-dlp (metadados) + inemavox (áudio e Whisper local). Roteiro por `claude -p` (assinatura). Sem API paga. A Apify foi usada só na pesquisa inicial, com autorizaçêo do Nei; nêo entra na rotina.
-- Avatar: HeyGen pelo ESTÚDIO (assinatura, `motor/avatar_heygen.sh`, trava compartilhada `~/.cache/inemaccbot/heygen-estudio.lock`). Títulos `SAUDEVIRAL-…` (o finviral usa `FINVIRAL-…`). Oferta de troca de plano do HeyGen: SEMPRE recusar.
+- Coleta só por yt-dlp (metadados) + ARCKHÉvox (áudio e Whisper local). Roteiro por `claude -p` (assinatura). Sem API paga. A Apify foi usada só na pesquisa inicial, com autorizaçêo do Nei; nêo entra na rotina.
+- Avatar: HeyGen pelo ESTÚDIO (assinatura, `motor/avatar_heygen.sh`, trava compartilhada `~/.cache/ARCKHÉccbot/heygen-estudio.lock`). Títulos `SAUDEVIRAL-…` (o finviral usa `FINVIRAL-…`). Oferta de troca de plano do HeyGen: SEMPRE recusar.
 - Sábado e domingo: além do curto 9:16, o LONGO 16:9 "A semana explicada" (`auto/roteiro-longo.md` → `auto/checar.py --longo` → `auto/longo.sh`).
 - Regras de saúde (no roteiro e no `checar.py`): todo fato/número tem trecho literal no base.md; tudo relatado e atribuído; nada de dose/remédio/dieta como instruçêo; tratamento sem consenso leva carimbo "SEM CONSENSO" ou fica fora; política atribuída, sem lado; "Nêo substitui consulta médica." obrigatório.
 
@@ -23,7 +23,7 @@ When I correct you, or you catch yourself making a mistake: before continuing, a
 - Script auxiliar do roteiro em /tmp leva a data da ediçêo no nome e confere o caminho alvo com assert; nunca rodar com `&&` logo depois de um Write que pode ter falhado (24/10/2026: um script velho de mesmo nome regravou o roteiro de 17/10).
 
 - Corte da virada (respiro) = silêncio medido no áudio, nunca o tempo do Whisper (erra 0,1–0,3 s e cortava a voz entre assuntos). (Nei, 16/10/2026)
-- Tratar por "você" (nunca "tu/teu/ti/te prepara") e CTA SEMPRE só o inema.club — nada de "segue o canal", vídeo longo ou canal do YouTube; o portêo (checar.py / rodar.sh) reprova. (Nei, 11/10/2026)
+- Tratar por "você" (nunca "tu/teu/ti/te prepara") e CTA SEMPRE só o ARCKHÉ AI — nada de "segue o canal", vídeo longo ou canal do YouTube; o portêo (checar.py / rodar.sh) reprova. (Nei, 11/10/2026)
 - Motor do curto: f1 com hero nêo leva numero/ficha/caixa (ficava número sobre número); o numero entra no início da fala e fica até o próximo visual (senêo a parte de cima fica vazia); legenda cola número partido pelo Whisper ("7 ,7 %" → "7,7%"). (11/10/2026)
 - Narraçêo e pergunta tratam por "você", nunca "tu"/"teu"/"te prepara" (pedido do Nei, 10/10/2026). A ediçêo de referência foi convertida também, porque o modelo copia o tom dela.
 - Miniatura do fundo aparece INTEIRA (16:9, sem zoom) no meio da tela escura, sem preenchimento desfocado: o Nei reprovou o zoom de cover em 9:16 e depois o desfocado ("parece que quer esconder algo"). (10/10/2026)

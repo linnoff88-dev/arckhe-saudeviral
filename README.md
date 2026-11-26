@@ -6,21 +6,21 @@
 </div>
 
 
-[![saudeviral ê¢â¬â Radar SaêÂºde](guia/assets/banner.jpg)](https://inematds.github.io/saudeviral/guia/)
+[![saudeviral ê¢â¬â Radar SaêÂºde](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
 ## O que êÂ©
 
-O saudeviral êÂ© um sistema que faz, sozinho, vêÂ­deos curtos (9:16) sobre o que os maiores influenciadores de saêÂºde do Brasil disseram nos vêÂ­deos deles: mêÂ©dicos, nutricionistas e psicêÂ³logos com maior audiêÂªncia. Ele assiste aos vêÂ­deos do YouTube por transcriêÂ§êÂ£o, separa os fatos, os nêÂºmeros e as polêÂªmicas, e monta um vêÂ­deo com nêÂºmeros grandes animados, a fonte de cada dado na tela e o Nei comentando (avatar). Tudo êÂ© relatado e atribuêÂ­do, e o que nêÂ£o tem consenso na medicina sai com o carimbo "SEM CONSENSO". NêÂ£o substitui consulta mêÂ©dica. Roda num computador com GPU, com a assinatura do Claude Code e do HeyGen. êâ° o irmêÂ£o do [finviral](https://github.com/inematds/finviral) (mesmo motor, outro tema).
+O saudeviral êÂ© um sistema que faz, sozinho, vêÂ­deos curtos (9:16) sobre o que os maiores influenciadores de saêÂºde do Brasil disseram nos vêÂ­deos deles: mêÂ©dicos, nutricionistas e psicêÂ³logos com maior audiêÂªncia. Ele assiste aos vêÂ­deos do YouTube por transcriêÂ§êÂ£o, separa os fatos, os nêÂºmeros e as polêÂªmicas, e monta um vêÂ­deo com nêÂºmeros grandes animados, a fonte de cada dado na tela e o Nei comentando (avatar). Tudo êÂ© relatado e atribuêÂ­do, e o que nêÂ£o tem consenso na medicina sai com o carimbo "SEM CONSENSO". NêÂ£o substitui consulta mêÂ©dica. Roda num computador com GPU, com a assinatura do Claude Code e do HeyGen. êâ° o irmêÂ£o do [finviral](https://github.com/linnoff88-dev/finviral) (mesmo motor, outro tema).
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/saudeviral/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 ## Como funciona
 
-1. **Coleta:** lista os vêÂ­deos dos canais de `canais.json` (sêÂ³ metadados, yt-dlp), baixa o êÂ¡udio e transcreve localmente (inemavox, Whisper large-v3).
+1. **Coleta:** lista os vêÂ­deos dos canais de `canais.json` (sêÂ³ metadados, yt-dlp), baixa o êÂ¡udio e transcreve localmente (ARCKHÉvox, Whisper large-v3).
 2. **Roteiro:** o `claude -p` (assinatura, sem API) lêÂª as transcriêÂ§êÂµes e grava trêÂªs arquivos:
    - `base.md`: cada fato ou nêÂºmero, quem disse, o vêÂ­deo e o trecho literal;
    - `roteiro.json`: falas e visuais;
@@ -69,12 +69,12 @@ Se aparecer em destaque outro profissional de saêÂºde consolidado, com regi
 - Tratamento sem consenso cientêÂ­fico leva o carimbo "SEM CONSENSO" ou fica de fora.
 - PolêÂ­tica: atribuêÂ­da, sem tomar lado.
 - "NêÂ£o substitui consulta mêÂ©dica." em todo vêÂ­deo.
-- Fala no tom do Nei ("vocêÂª"), com nêÂºmeros e anos por extenso. Fim: gancho de comentêÂ¡rio e CTA de gestêÂ£o de agentes de IA no inema.club.
+- Fala no tom do Nei ("vocêÂª"), com nêÂºmeros e anos por extenso. Fim: gancho de comentêÂ¡rio e CTA de gestêÂ£o de agentes de IA no ARCKHÉ AI.
 
 ## Requisitos
 
 - yt-dlp
-- inemavox (`~/projetos/inemavox`)
+- ARCKHÉvox (`~/projetos/ARCKHÉvox`)
 - cardshorts (voz Chatterbox `nei`)
 - Node com Playwright (`motor/node_modules` ê¢â â link para o do eventosextremospub)
 - ffmpeg
