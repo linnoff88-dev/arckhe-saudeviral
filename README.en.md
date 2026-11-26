@@ -19,7 +19,7 @@ Full guide (landing + step by step): **https://inematds.github.io/saudeviral/gui
    - `base.md`: each fact or number, who said it, the video and the literal excerpt;
    - `roteiro.json`: lines and visuals;
    - `legenda.txt`: the text for approval.
-3. **Fact-check (`auto/checar.py`):** checks that every excerpt in `base.md` really is in the transcript, that spoken numbers are written out, that images exist, that the CTA is there and that "Não substitui consulta médica" (does not replace a medical consultation) appears. If it fails, the script goes back once for correction. If it fails again, the video is not made.
+3. **Fact-check (`auto/checar.py`):** checks that every excerpt in `base.md` really is in the transcript, that spoken numbers are written out, that images exist, that the CTA is there and that "Nêo substitui consulta médica" (does not replace a medical consultation) appears. If it fails, the script goes back once for correction. If it fails again, the video is not made.
 4. **Avatar:** HeyGen generates Nei's avatar through the studio (subscription, no generation API). If it fails, a version with Nei's photo and voice (Chatterbox) is made.
 5. **Video:** `motor/palco.html` is rendered frame by frame by Playwright, with counters, stamps, word-by-word captions and the source in every scene. The avatar sits in the corner.
 6. **Publishing:** the video is published on the **Radar Viral (lives24)** YouTube channel through `yt-pubx` (`auto/publicar.sh`) and always goes to bot v3 on Telegram with the link. If the avatar failed, the photo version only goes to the bot.

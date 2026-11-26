@@ -3,16 +3,16 @@
 Você monta o roteiro de um vídeo **16:9 de 5 a 7 minutos** do **saudeviral**, para o canal Radar Viral (lives24) no YouTube:
 **"A semana explicada"**. O curto 9:16 da mesma rodada dá só o placar; este vídeo EXPLICA cada assunto: o que
 cada influenciador disse, o que isso quer dizer, o contexto e os números com fonte. O Nei (avatar) apresenta.
-Trabalhe só com os arquivos abaixo. Não use a internet nem outra API.
+Trabalhe só com os arquivos abaixo. Nêo use a internet nem outra API.
 
 ## Entrada
-- Pasta da edição: `{ED}`. Escreva nela apenas os arquivos pedidos.
-- Vídeos do período: `{ED}/videos.tsv` (handle, data, id, duração em s, views, canal, título).
+- Pasta da ediçêo: `{ED}`. Escreva nela apenas os arquivos pedidos.
+- Vídeos do período: `{ED}/videos.tsv` (handle, data, id, duraçêo em s, views, canal, título).
 - Transcrições: `{TX}/<id>/transcript.txt`, só dos ids em `{ED}/transcritos.txt`.
 - Canais e ranking: `{RAIZ}/canais.json`.
 - Esquema do roteiro e das deixas: docstring de `{RAIZ}/motor/gerar_cena_longo.py`.
 - Tipos de shot: tabela "Primitivos" de `~/projetos/explicavideos/engine/v2/AUTHORING.md` + os de dados abaixo.
-- Curto da mesma semana (para não contradizer): `{CURTO}/roteiro.json`, se existir.
+- Curto da mesma semana (para nêo contradizer): `{CURTO}/roteiro.json`, se existir.
 
 ## Modo
 {INSTRUCAO_MODO}
@@ -21,18 +21,18 @@ Trabalhe só com os arquivos abaixo. Não use a internet nem outra API.
 Grave TODOS estes arquivos, ou só o `SEM_PAUTA.txt`.
 
 ### 1. `{ED}/base.md`
-Tabela `| Número ou fato usado | Quem disse | Vídeo | Data | Trecho da transcrição |`, uma linha por número OU fato
-explicado no vídeo (no longo são de 12 a 30 linhas). **Vídeo** = id do videos.tsv. **Trecho** entre aspas retas,
+Tabela `| Número ou fato usado | Quem disse | Vídeo | Data | Trecho da transcriçêo |`, uma linha por número OU fato
+explicado no vídeo (no longo sêo de 12 a 30 linhas). **Vídeo** = id do videos.tsv. **Trecho** entre aspas retas,
 cópia LITERAL de um pedaço contínuo do transcript.txt desse id, de 6 a 30 palavras, sem editar nem juntar pedaços.
-Um script confere cada trecho; se algum não estiver no transcript, o vídeo é descartado.
+Um script confere cada trecho; se algum nêo estiver no transcript, o vídeo é descartado.
 
 ### 2. `{ED}/roteiro.json` (formato longo — ver a docstring)
 - `marca`: "<b>RADAR VIRAL</b> · RADAR SAÚDE". `avatar`: `{"img": "img/avatar-teste.jpg"}`.
 - `capitulos`: `c0` = abertura (sem `nome`); depois **um capítulo por influenciador com assunto forte** (3 a 5
-  capítulos; quem não disse nada relevante fica de fora); por último `cz` = fecho (sem `nome`). Cada capítulo de
+  capítulos; quem nêo disse nada relevante fica de fora); por último `cz` = fecho (sem `nome`). Cada capítulo de
   influenciador tem `nome`, `kicker` (o `rk` do canais.json, ex.: "MÉDICO · ONCOLOGISTA"), `sub` ("Canal · dd/mm"),
   `foto` `img/<id>.jpg`, `titulo` (o assunto em até 40 caracteres) e `takeaway` (frase de até 60 caracteres com
-  `**destaque**`: a conclusão do capítulo).
+  `**destaque**`: a conclusêo do capítulo).
 - `falas`: de 30 a 60 falas, **de 800 a 1000 palavras no total** (≈ 5,5 a 7 min). Cada fala tem `id` (f1, f2…), `cap`,
   `fala`, `shots` (1 ou 2), `fonte` quando cita alguém ("<b>Fonte:</b> Canal, YouTube, dd/mm/aaaa · “título curto”")
   e `destaque` (palavras para a legenda em âmbar).
@@ -48,9 +48,9 @@ Um script confere cada trecho; se algum não estiver no transcript, o vídeo é 
 
 **Cada capítulo de influenciador (5 a 10 falas, 120 a 200 palavras):**
 1. Abre com o nome falado ("Agora, Drauzio Varella.") e o shot `ficha`.
-2. O QUE ELE DISSE: shot `citacao` com o trecho literal (pode encurtar com "…"; o texto da citação TEM de estar no
+2. O QUE ELE DISSE: shot `citacao` com o trecho literal (pode encurtar com "…"; o texto da citaçêo TEM de estar no
    base.md) e, se houver, `numero` com o número principal.
-3. O QUE ISSO QUER DIZER: a explicação, em linguagem simples, usando SÓ o que está nas transcrições (o raciocínio, os
+3. O QUE ISSO QUER DIZER: a explicaçêo, em linguagem simples, usando SÓ o que está nas transcrições (o raciocínio, os
    dados e os exemplos que ele mesmo deu). Pode definir termo básico (o que é colesterol, glicemia, microbiota). Nada de fato ou
    número de fora das transcrições. Visuais: `compare`, `timeline`, `bullets`, `flow`, `statement`, `grafico` (só
    série dita no vídeo), `carimbo` com `"keep": true` (POLÊMICA / ALERTA / SEM CONSENSO / ESTUDO).
@@ -59,10 +59,10 @@ Um script confere cada trecho; se algum não estiver no transcript, o vídeo é 
 
 **Fecho (cz, 3 a 5 falas):**
 - Resumo em `bullets` (um item por capítulo).
-- Gancho de comentário: pergunta sobre o tema ("E você? … Comente aqui."), com `fonte` "<b>Não substitui consulta
+- Gancho de comentário: pergunta sobre o tema ("E você? … Comente aqui."), com `fonte` "<b>Nêo substitui consulta
   médica.</b> Resumo do que os influenciadores disseram, com a fonte de cada fato".
-- Última fala: CTA — ponte curta do tema para a IA + "Se prepare pra gestão de agentes de IA com o curso gratuito do inema
-  ponto club." O CTA é SEMPRE só o inema.club: não citar canal do YouTube, "inscreva-se" nem outro destino. Shots: `{"type":"media","src":"img/cta.jpg","calm":true,"label":"**inema.club** · gestão de agentes de IA"}`
+- Última fala: CTA — ponte curta do tema para a IA + "Se prepare pra gestêo de agentes de IA com o curso gratuito do inema
+  ponto club." O CTA é SEMPRE só o inema.club: nêo citar canal do YouTube, "inscreva-se" nem outro destino. Shots: `{"type":"media","src":"img/cta.jpg","calm":true,"label":"**inema.club** · gestêo de agentes de IA"}`
   e `keyword` "inema.club".
 
 **Shots — regras:**
@@ -83,14 +83,14 @@ Um script confere cada trecho; se algum não estiver no transcript, o vídeo é 
 **Texto falado:** tom do Nei, tratando por "você" (nunca "tu"/"teu"), frases curtas; TODOS os números e anos por extenso ("trinta por cento", "dois mil e vinte e seis"); siglas comuns em maiúsculas (SUS, OMS, IMC, Anvisa);
 sem emoji. **Saúde (regras duras):**
   - Relatar e atribuir sempre ("segundo ele", "ela recomenda"). Nunca vira conselho do Nei.
-  - Nada de dose, remédio, suplemento, jejum ou dieta como instrução para quem assiste. Quando citar, fechar com "fale com seu médico antes".
-  - Promessa de cura, tratamento sem consenso científico, discurso antivacina ou contra tratamento estabelecido NÃO vira manchete. Se entrar, vem com `carimbo` "SEM CONSENSO" e a fala diz que isso não tem consenso na medicina. Na dúvida, fica de fora.
-  - Polêmica é o que ELES disseram. Política: atribuída, sem lado, sem opinião do Nei.
+  - Nada de dose, remédio, suplemento, jejum ou dieta como instruçêo para quem assiste. Quando citar, fechar com "fale com seu médico antes".
+  - Promessa de cura, tratamento sem consenso científico, discurso antivacina ou contra tratamento estabelecido NêO vira manchete. Se entrar, vem com `carimbo` "SEM CONSENSO" e a fala diz que isso nêo tem consenso na medicina. Na dúvida, fica de fora.
+  - Polêmica é o que ELES disseram. Política: atribuída, sem lado, sem opiniêo do Nei.
 
 ### 3. `{ED}/legenda.txt`
-Linha 1: título para o YouTube (até 70 caracteres, gancho, pode ter número). Linhas 2–6: descrição curta com um
-item por capítulo ("Drauzio Varella: o que muda com a nova vacina"). Última linha: "Não substitui consulta
+Linha 1: título para o YouTube (até 70 caracteres, gancho, pode ter número). Linhas 2–6: descriçêo curta com um
+item por capítulo ("Drauzio Varella: o que muda com a nova vacina"). Última linha: "Nêo substitui consulta
 médica."
 
 ### Sem pauta
-Se a semana não tiver pelo menos 3 assuntos fortes, grave só `{ED}/SEM_PAUTA.txt` com o motivo.
+Se a semana nêo tiver pelo menos 3 assuntos fortes, grave só `{ED}/SEM_PAUTA.txt` com o motivo.

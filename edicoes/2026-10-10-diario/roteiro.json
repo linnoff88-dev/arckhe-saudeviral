@@ -5,15 +5,15 @@
   "img": "img/avatar-teste.jpg",
   "tag": "<b>NEI MALDANER</b> · INEMA"
  },
- "hero": "<div class=\"dt\">10/10/2026 · SÁBADO</div><div class=\"t1\">SAÚDE NO YOUTUBE</div><div class=\"t2\">1 TRILHÃO</div><div class=\"t3\">DE VIEWS EM VÍDEOS DE SAÚDE</div><div class=\"t4\">O que os maiores influenciadores de saúde do Brasil publicaram nos últimos dias</div><div class=\"rostos\"><div style=\"background-image:url('img/r6hOqxcyTHk.jpg')\"></div><div style=\"background-image:url('img/AFTZx1MSM4Q.jpg')\"></div><div style=\"background-image:url('img/OBJcIm9__RE.jpg')\"></div></div>",
+ "hero": "<div class=\"dt\">10/10/2026 · SÁBADO</div><div class=\"t1\">SAÚDE NO YOUTUBE</div><div class=\"t2\">1 TRILHêO</div><div class=\"t3\">DE VIEWS EM VÍDEOS DE SAÚDE</div><div class=\"t4\">O que os maiores influenciadores de saúde do Brasil publicaram nos últimos dias</div><div class=\"rostos\"><div style=\"background-image:url('img/r6hOqxcyTHk.jpg')\"></div><div style=\"background-image:url('img/AFTZx1MSM4Q.jpg')\"></div><div style=\"background-image:url('img/OBJcIm9__RE.jpg')\"></div></div>",
  "falas": [
   {
    "id": "f1",
    "fundo": "img/r6hOqxcyTHk.jpg",
-   "fala": "Um trilhão de visualizações só em vídeos de saúde. Quem contou foi o diretor de saúde do YouTube, no canal do Drauzio Varella.",
-   "fonte": "<b>Fonte:</b> Drauzio Varella, YouTube, 08/10/2026 · “Por que democratizar a informação em saúde é importante?”",
+   "fala": "Um trilhêo de visualizações só em vídeos de saúde. Quem contou foi o diretor de saúde do YouTube, no canal do Drauzio Varella.",
+   "fonte": "<b>Fonte:</b> Drauzio Varella, YouTube, 08/10/2026 · “Por que democratizar a informaçêo em saúde é importante?”",
    "destaque": [
-    "trilhão",
+    "trilhêo",
     "saúde",
     "Drauzio"
    ]
@@ -35,12 +35,12 @@
     "unid": " bi",
     "cor": "#2bff88",
     "seta": "▲",
-    "l": "de 740 bilhões para 1 trilhão, segundo o diretor de saúde do YouTube",
+    "l": "de 740 bilhões para 1 trilhêo, segundo o diretor de saúde do YouTube",
     "em": "antes"
    },
    "caixa": {
     "k": "Diretor de saúde do YouTube disse",
-    "q": "Nós anunciamos há dois meses que passamos 1 trilhão de visões em informação de saúde.",
+    "q": "Nós anunciamos há dois meses que passamos 1 trilhêo de visões em informaçêo de saúde.",
     "w": "DrauzioCast, 08/10/2026",
     "em": "segue"
    },
@@ -62,7 +62,7 @@
       "em": "profissional"
      },
      {
-      "txt": "Selo: instituição acreditada",
+      "txt": "Selo: instituiçêo acreditada",
       "em": "hospital"
      },
      {
@@ -80,7 +80,7 @@
   {
    "id": "f4",
    "fundo": "img/AFTZx1MSM4Q.jpg",
-   "fala": "A nutricionista Patricia Leite derrubou um mito: limão em água morna não queima mais gordura. Segundo ela, limão demais ataca os dentes. Fala com teu médico antes.",
+   "fala": "A nutricionista Patricia Leite derrubou um mito: limêo em água morna nêo queima mais gordura. Segundo ela, limêo demais ataca os dentes. Fala com teu médico antes.",
    "ficha": {
     "nome": "Patricia Leite",
     "canal": "08/10 · 17 mil views",
@@ -89,7 +89,7 @@
    },
    "caixa": {
     "k": "Patricia Leite disse",
-    "q": "A água ser morna não vai ativar mais o limão, queimar mais gordura.",
+    "q": "A água ser morna nêo vai ativar mais o limêo, queimar mais gordura.",
     "w": "vídeo de 08/10/2026",
     "em": "mito"
    },
@@ -97,7 +97,7 @@
     "txt": "ALERTA",
     "em": "dentes"
    },
-   "fonte": "<b>Fonte:</b> Patricia Leite, YouTube, 08/10/2026 · “Você está bebendo água com limão errado!”",
+   "fonte": "<b>Fonte:</b> Patricia Leite, YouTube, 08/10/2026 · “Você está bebendo água com limêo errado!”",
    "destaque": [
     "mito",
     "gordura",
@@ -107,7 +107,7 @@
   {
    "id": "f5",
    "fundo": "img/OBJcIm9__RE.jpg",
-   "fala": "E a psiquiatra Ana Beatriz Barbosa contou: vendeu o próprio carro pra lançar o livro dela sobre déficit de atenção. Deu três mil exemplares.",
+   "fala": "E a psiquiatra Ana Beatriz Barbosa contou: vendeu o próprio carro pra lançar o livro dela sobre déficit de atençêo. Deu três mil exemplares.",
    "ficha": {
     "nome": "Ana Beatriz Barbosa",
     "canal": "PodPeople · 08/10 · 10 mil views",
@@ -132,7 +132,7 @@
    "destaque": [
     "carro",
     "livro",
-    "atenção"
+    "atençêo"
    ]
   },
   {
@@ -147,12 +147,12 @@
       "em": "pesquisou"
      },
      {
-      "txt": "Não, vou direto ao médico",
+      "txt": "Nêo, vou direto ao médico",
       "em": "médico"
      }
     ]
    },
-   "fonte": "<b>Não substitui consulta médica.</b> Resumo do que os influenciadores disseram, com a fonte de cada fato",
+   "fonte": "<b>Nêo substitui consulta médica.</b> Resumo do que os influenciadores disseram, com a fonte de cada fato",
    "destaque": [
     "tu",
     "sintoma",
@@ -163,19 +163,19 @@
   {
    "id": "f7",
    "fundo": "img/cta.jpg",
-   "fala": "A saúde já mora no vídeo, e a inteligência artificial vem junto. Te prepara pra gestão de agentes de IA: curso gratuito no inema ponto club.",
-   "hero": "<div class=\"t1\" style=\"font-size:96px\">GESTÃO DE</div><div class=\"t5\">AGENTES DE IA</div><img class=\"arte\" src=\"img/cta.jpg\">",
+   "fala": "A saúde já mora no vídeo, e a inteligência artificial vem junto. Te prepara pra gestêo de agentes de IA: curso gratuito no inema ponto club.",
+   "hero": "<div class=\"t1\" style=\"font-size:96px\">GESTêO DE</div><div class=\"t5\">AGENTES DE IA</div><img class=\"arte\" src=\"img/cta.jpg\">",
    "caixa": {
     "tipo": "cta",
     "a": "INEMA.CLUB",
-    "b": "Curso gratuito: gestão de agentes de IA. Manda pra quem vive no YouTube.",
-    "em": "gestão"
+    "b": "Curso gratuito: gestêo de agentes de IA. Manda pra quem vive no YouTube.",
+    "em": "gestêo"
    },
    "fonte": "<b>inema.club</b> · cursos gratuitos de tecnologia e IA",
    "destaque": [
     "inteligência",
     "artificial",
-    "gestão",
+    "gestêo",
     "agentes",
     "gratuito",
     "inema"

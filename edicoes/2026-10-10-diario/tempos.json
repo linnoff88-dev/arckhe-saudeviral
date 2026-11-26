@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Um trilhão de visualizações só em vídeos de saúde. Quem contou foi o diretor de saúde do YouTube, no canal do Drauzio Varella.",
+  "fala": "Um trilhêo de visualizações só em vídeos de saúde. Quem contou foi o diretor de saúde do YouTube, no canal do Drauzio Varella.",
   "ini": 0.0,
   "fim": 9.072,
   "palavras": [
@@ -11,7 +11,7 @@
     "f": 0.14
    },
    {
-    "w": "trilhão",
+    "w": "trilhêo",
     "t": 0.14,
     "f": 0.56
    },
@@ -305,7 +305,7 @@
  },
  {
   "id": "f4",
-  "fala": "A nutricionista Patricia Leite derrubou um mito: limão em água morna não queima mais gordura. Segundo ela, limão demais ataca os dentes. Fala com teu médico antes.",
+  "fala": "A nutricionista Patricia Leite derrubou um mito: limêo em água morna nêo queima mais gordura. Segundo ela, limêo demais ataca os dentes. Fala com teu médico antes.",
   "ini": 22.849,
   "fim": 34.693,
   "palavras": [
@@ -345,7 +345,7 @@
     "f": 25.569
    },
    {
-    "w": "Limão",
+    "w": "Limêo",
     "t": 25.589,
     "f": 26.269
    },
@@ -365,7 +365,7 @@
     "f": 26.989
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 26.989,
     "f": 27.349
    },
@@ -395,7 +395,7 @@
     "f": 29.569
    },
    {
-    "w": "limão",
+    "w": "limêo",
     "t": 29.689,
     "f": 31.009
    },
@@ -448,7 +448,7 @@
  },
  {
   "id": "f5",
-  "fala": "E a psiquiatra Ana Beatriz Barbosa contou: vendeu o próprio carro pra lançar o livro dela sobre déficit de atenção. Deu três mil exemplares.",
+  "fala": "E a psiquiatra Ana Beatriz Barbosa contou: vendeu o próprio carro pra lançar o livro dela sobre déficit de atençêo. Deu três mil exemplares.",
   "ini": 34.693,
   "fim": 44.413,
   "palavras": [
@@ -548,7 +548,7 @@
     "f": 41.273
    },
    {
-    "w": "atenção.",
+    "w": "atençêo.",
     "t": 41.273,
     "f": 41.473
    },
@@ -654,7 +654,7 @@
  },
  {
   "id": "f7",
-  "fala": "A saúde já mora no vídeo, e a inteligência artificial vem junto. Te prepara pra gestão de agentes de IA: curso gratuito no inema ponto club.",
+  "fala": "A saúde já mora no vídeo, e a inteligência artificial vem junto. Te prepara pra gestêo de agentes de IA: curso gratuito no inema ponto club.",
   "ini": 49.645,
   "fim": 59.538,
   "palavras": [
@@ -739,7 +739,7 @@
     "f": 54.465
    },
    {
-    "w": "gestão",
+    "w": "gestêo",
     "t": 54.465,
     "f": 54.825
    },

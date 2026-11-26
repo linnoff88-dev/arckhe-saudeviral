@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>saudeviral — o radar dos influenciadores de saúde em 1 minuto</title>
-<meta name="description" content="saudeviral: sistema que transcreve os vídeos dos maiores influenciadores de saúde do Brasil e monta, sozinho, um vídeo 9:16 com os fatos, a fonte na tela e o Nei comentando. Não substitui consulta médica.">
+<meta name="description" content="saudeviral: sistema que transcreve os vídeos dos maiores influenciadores de saúde do Brasil e monta, sozinho, um vídeo 9:16 com os fatos, a fonte na tela e o Nei comentando. Nêo substitui consulta médica.">
 <link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/saudeviral/guia/">
 <link rel="alternate" hreflang="en" href="https://inematds.github.io/saudeviral/guia/en/">
 <link rel="alternate" hreflang="es" href="https://inematds.github.io/saudeviral/guia/es/">
@@ -142,28 +142,28 @@
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em resumo</span>
-  <p>O saudeviral é um sistema que faz, sozinho, vídeos curtos (9:16) sobre o que os maiores influenciadores de saúde do Brasil disseram nos vídeos deles: médicos, nutricionistas e psicólogos com maior audiência. Ele assiste aos vídeos do YouTube por transcrição, separa os fatos, os números e as polêmicas, e monta um vídeo com a fonte de cada dado na tela e o Nei comentando (avatar). Tudo é relatado e atribuído, e o que não tem consenso na medicina sai com o carimbo "SEM CONSENSO". Não substitui consulta médica. Aos sábados e domingos sai também o vídeo longo 16:9 "A semana explicada". Tudo é publicado sozinho no canal INEMA TIA do YouTube e enviado ao Telegram. É o irmão do finviral: mesmo motor, outro tema.</p>
+  <p>O saudeviral é um sistema que faz, sozinho, vídeos curtos (9:16) sobre o que os maiores influenciadores de saúde do Brasil disseram nos vídeos deles: médicos, nutricionistas e psicólogos com maior audiência. Ele assiste aos vídeos do YouTube por transcriçêo, separa os fatos, os números e as polêmicas, e monta um vídeo com a fonte de cada dado na tela e o Nei comentando (avatar). Tudo é relatado e atribuído, e o que nêo tem consenso na medicina sai com o carimbo "SEM CONSENSO". Nêo substitui consulta médica. Aos sábados e domingos sai também o vídeo longo 16:9 "A semana explicada". Tudo é publicado sozinho no canal INEMA TIA do YouTube e enviado ao Telegram. É o irmêo do finviral: mesmo motor, outro tema.</p>
 </div></section>
 
 <section id="oque"><div class="wrap">
   <span class="chip">O que é</span>
   <h2>Um radar de saúde que se monta sozinho</h2>
-  <p class="sub">Toda madrugada o saudeviral lê o que os canais publicaram, confere cada fato contra a transcrição e publica um vídeo pronto. Não substitui consulta médica: o vídeo relata o que cada um disse, sempre com a fonte.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Fluxo do saudeviral: coleta, transcrição, roteiro, conferência, avatar e bot v3" loading="lazy" style="width:100%;display:block"></figure>
+  <p class="sub">Toda madrugada o saudeviral lê o que os canais publicaram, confere cada fato contra a transcriçêo e publica um vídeo pronto. Nêo substitui consulta médica: o vídeo relata o que cada um disse, sempre com a fonte.</p>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Fluxo do saudeviral: coleta, transcriçêo, roteiro, conferência, avatar e bot v3" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
-    <div class="card"><h3>🔎 Só fato com fonte</h3><p>Cada fato ou número precisa estar na transcrição, com o trecho literal. Canal, data e título aparecem na tela em toda cena.</p></div>
-    <div class="card"><h3>⚕️ Sem conselho médico</h3><p>Tudo é atribuído ("segundo ele"). Nada de dose, remédio ou dieta como instrução. Tratamento sem consenso leva o carimbo "SEM CONSENSO" ou fica de fora.</p></div>
-    <div class="card"><h3>🔒 Tudo pela assinatura</h3><p>Roteiro com o <code>claude -p</code> (assinatura, sem API), transcrição local com Whisper e avatar pelo estúdio do HeyGen. A oferta de troca de plano do HeyGen é sempre recusada.</p></div>
+    <div class="card"><h3>🔎 Só fato com fonte</h3><p>Cada fato ou número precisa estar na transcriçêo, com o trecho literal. Canal, data e título aparecem na tela em toda cena.</p></div>
+    <div class="card"><h3>⚕️ Sem conselho médico</h3><p>Tudo é atribuído ("segundo ele"). Nada de dose, remédio ou dieta como instruçêo. Tratamento sem consenso leva o carimbo "SEM CONSENSO" ou fica de fora.</p></div>
+    <div class="card"><h3>🔒 Tudo pela assinatura</h3><p>Roteiro com o <code>claude -p</code> (assinatura, sem API), transcriçêo local com Whisper e avatar pelo estúdio do HeyGen. A oferta de troca de plano do HeyGen é sempre recusada.</p></div>
   </div>
 </div></section>
 
 <section id="fluxo"><div class="wrap">
   <span class="chip">Como funciona</span>
-  <h2>Da transcrição ao YouTube, sem mão humana no meio</h2>
-  <p class="sub">Etapas encadeadas pelo <code>auto/rodar.sh</code>. Se a conferência reprovar duas vezes, o vídeo não é feito.</p>
+  <h2>Da transcriçêo ao YouTube, sem mêo humana no meio</h2>
+  <p class="sub">Etapas encadeadas pelo <code>auto/rodar.sh</code>. Se a conferência reprovar duas vezes, o vídeo nêo é feito.</p>
   <div class="flow">
     <span>Coleta</span><span class="arr">→</span>
-    <span>Transcrição</span><span class="arr">→</span>
+    <span>Transcriçêo</span><span class="arr">→</span>
     <span>Roteiro</span><span class="arr">→</span>
     <span>Conferência</span><span class="arr">→</span>
     <span>Avatar</span><span class="arr">→</span>
@@ -171,19 +171,19 @@
     <span>YouTube + bot</span>
   </div>
   <div class="grid g3" style="margin-top:26px">
-    <div class="card"><div class="num">1</div><h3>Coleta e transcrição</h3><p>Lista os vídeos dos canais de <code>canais.json</code> (só metadados, yt-dlp), baixa o áudio e transcreve localmente (inemavox, Whisper large-v3).</p></div>
+    <div class="card"><div class="num">1</div><h3>Coleta e transcriçêo</h3><p>Lista os vídeos dos canais de <code>canais.json</code> (só metadados, yt-dlp), baixa o áudio e transcreve localmente (inemavox, Whisper large-v3).</p></div>
     <div class="card"><div class="num">2</div><h3>Roteiro</h3><p>O <code>claude -p</code> lê as transcrições e grava <code>base.md</code> (cada fato, quem disse, o vídeo e o trecho literal), <code>roteiro.json</code> (falas e visuais) e <code>legenda.txt</code>.</p></div>
-    <div class="card"><div class="num">3</div><h3>Conferência</h3><p>O <code>auto/checar.py</code> confere se cada trecho está na transcrição, se os números da fala estão por extenso, se as imagens existem, se há CTA e o aviso "Não substitui consulta médica". Reprovou: volta uma vez para correção.</p></div>
-    <div class="card"><div class="num">4</div><h3>Avatar</h3><p>O HeyGen gera o avatar do Nei pelo estúdio (assinatura). O <code>motor/retempo.py</code> alinha a arte à fala. Se o HeyGen falhar, sai a versão com a foto e a voz do Nei (Chatterbox).</p></div>
+    <div class="card"><div class="num">3</div><h3>Conferência</h3><p>O <code>auto/checar.py</code> confere se cada trecho está na transcriçêo, se os números da fala estêo por extenso, se as imagens existem, se há CTA e o aviso "Nêo substitui consulta médica". Reprovou: volta uma vez para correçêo.</p></div>
+    <div class="card"><div class="num">4</div><h3>Avatar</h3><p>O HeyGen gera o avatar do Nei pelo estúdio (assinatura). O <code>motor/retempo.py</code> alinha a arte à fala. Se o HeyGen falhar, sai a versêo com a foto e a voz do Nei (Chatterbox).</p></div>
     <div class="card"><div class="num">5</div><h3>Vídeo</h3><p>O <code>motor/palco.html</code> é renderizado quadro a quadro pelo Playwright, com contadores, carimbo e a fonte em toda cena. O avatar fica no canto.</p></div>
-    <div class="card"><div class="num">6</div><h3>Publicação</h3><p>O <code>auto/publicar.sh</code> publica no YouTube INEMA TIA (lives2) pelo <code>yt-pubx</code> e manda sempre ao bot v3, com o link. Se o avatar falhou, a versão com foto só vai ao bot.</p></div>
+    <div class="card"><div class="num">6</div><h3>Publicaçêo</h3><p>O <code>auto/publicar.sh</code> publica no YouTube INEMA TIA (lives2) pelo <code>yt-pubx</code> e manda sempre ao bot v3, com o link. Se o avatar falhou, a versêo com foto só vai ao bot.</p></div>
   </div>
 </div></section>
 
 <section id="agenda"><div class="wrap">
   <span class="chip">Agenda</span>
   <h2>Três rodadas por semana, às 05:00</h2>
-  <p class="sub">Timers do systemd de usuário. O horário fica longe do finviral (02:00) para os dois não disputarem a GPU e o HeyGen. Dia fraco não vira vídeo: o bot recebe "sem pauta".</p>
+  <p class="sub">Timers do systemd de usuário. O horário fica longe do finviral (02:00) para os dois nêo disputarem a GPU e o HeyGen. Dia fraco nêo vira vídeo: o bot recebe "sem pauta".</p>
   <div class="phase"><div class="tag">Seg a sex</div><div class="d"><strong>Rodada <code>diario</code> · 40–60 s</strong><span>O que eles publicaram ontem e anteontem: uma história principal e no máximo mais um ou dois fatos.</span></div></div>
   <div class="phase"><div class="tag">Sábado</div><div class="d"><strong>Rodada <code>semanal</code> · 90 s a 2 min</strong><span>Balanço da semana: o assunto mais forte, a polêmica e quem discordou de quem. Depois, o longo 16:9 "A semana explicada".</span></div></div>
   <div class="phase"><div class="tag">Domingo</div><div class="d"><strong>Rodada <code>domingo</code> · ~90 s</strong><span>Os alertas, hábitos e mitos que eles apontaram na semana, sempre atribuídos. Depois, o longo 16:9 explicado.</span></div></div>
@@ -192,11 +192,11 @@
 <section id="quem"><div class="wrap">
   <span class="chip">Influenciadores</span>
   <h2>Quem o saudeviral acompanha</h2>
-  <p class="sub">Base: Prêmio iBest 2024 (Influenciadores de Saúde) e medição própria de 10/10/2026 no YouTube e no Instagram (<code>pesquisa/influenciadores.md</code>). A coleta lê só o YouTube.</p>
+  <p class="sub">Base: Prêmio iBest 2024 (Influenciadores de Saúde) e mediçêo própria de 10/10/2026 no YouTube e no Instagram (<code>pesquisa/influenciadores.md</code>). A coleta lê só o YouTube.</p>
   <div class="grid g3">
-    <div class="card"><h3>🩺 Médicos</h3><p>Drauzio Varella (oncologista), Dayan Siebra (cirurgião vascular), Fernando Lemos (intestino), Paulo Muzy (esporte), Ana Escobar (pediatra), Ana Beatriz Barbosa (psiquiatra, PodPeople), Juliano Teles, Moacir Rosa (coração) e Thiago Castro (pediatria e autismo).</p></div>
-    <div class="card"><h3>🥗 Nutrição, mente e movimento</h3><p>Patricia Leite e Daniel Cady (nutricionistas), Rossandro Klinjey (psicólogo), Leiliane Rocha (psicóloga) e Marcio Atalla (educador físico).</p></div>
-    <div class="card"><h3>⚠️ Sob alerta de consenso</h3><p>Lair Ribeiro, Instituto Dr. Barakat, Christian Aguiar, Victor Sorrentino, Juliano Teles e Moacir Rosa: entram, mas o que não tem respaldo científico sai com o carimbo "SEM CONSENSO".</p></div>
+    <div class="card"><h3>🩺 Médicos</h3><p>Drauzio Varella (oncologista), Dayan Siebra (cirurgiêo vascular), Fernando Lemos (intestino), Paulo Muzy (esporte), Ana Escobar (pediatra), Ana Beatriz Barbosa (psiquiatra, PodPeople), Juliano Teles, Moacir Rosa (coraçêo) e Thiago Castro (pediatria e autismo).</p></div>
+    <div class="card"><h3>🥗 Nutriçêo, mente e movimento</h3><p>Patricia Leite e Daniel Cady (nutricionistas), Rossandro Klinjey (psicólogo), Leiliane Rocha (psicóloga) e Marcio Atalla (educador físico).</p></div>
+    <div class="card"><h3>⚠️ Sob alerta de consenso</h3><p>Lair Ribeiro, Instituto Dr. Barakat, Christian Aguiar, Victor Sorrentino, Juliano Teles e Moacir Rosa: entram, mas o que nêo tem respaldo científico sai com o carimbo "SEM CONSENSO".</p></div>
   </div>
 </div></section>
 
@@ -213,13 +213,13 @@
 
 <section id="guia"><div class="wrap">
   <span class="chip">Guia de uso · passo a passo</span>
-  <h2>Ligar, testar e rodar à mão</h2>
+  <h2>Ligar, testar e rodar à mêo</h2>
   <p class="sub">Comandos reais do repositório, executados na raiz do projeto.</p>
   <div class="step"><div class="b">1</div><div>
     <h3>Escolher os influenciadores</h3>
     <p>A lista fica em <code>canais.json</code>. Para pausar alguém sem apagar, use <code>"ativo": false</code>. O <code>handle</code> é o caminho do canal no YouTube.</p>
     <pre>{<span class="s">"handle"</span>: <span class="s">"channel/UC9zqTTVeClpqMQ5CLuJdWtw"</span>, <span class="s">"nome"</span>: <span class="s">"Drauzio Varella"</span>, <span class="s">"rk"</span>: <span class="s">"MÉDICO · ONCOLOGISTA"</span>, <span class="s">"ativo"</span>: true}</pre>
-    <p>Se aparecer em destaque outro profissional de saúde consolidado, com registro e confiável, o sistema sugere a inclusão na mensagem do bot. Só entra com o ok do Nei.</p>
+    <p>Se aparecer em destaque outro profissional de saúde consolidado, com registro e confiável, o sistema sugere a inclusêo na mensagem do bot. Só entra com o ok do Nei.</p>
   </div></div>
   <div class="step"><div class="b">2</div><div>
     <h3>Ligar a agenda</h3>
@@ -241,28 +241,28 @@
   </div></div>
   <div class="step"><div class="b">5</div><div>
     <h3>Acompanhar no Telegram e no YouTube</h3>
-    <p>Cada rodada publica no INEMA TIA (lives2) e manda o vídeo ao bot v3 com o link. Se não houver pauta ou algo falhar, o bot recebe o aviso.</p>
+    <p>Cada rodada publica no INEMA TIA (lives2) e manda o vídeo ao bot v3 com o link. Se nêo houver pauta ou algo falhar, o bot recebe o aviso.</p>
   </div></div>
 </div></section>
 
 <section id="regras"><div class="wrap">
   <span class="chip">Regras de cada vídeo</span>
   <h2>O que todo vídeo cumpre</h2>
-  <p class="sub">O portão de conferência e o roteiro seguem estas regras.</p>
+  <p class="sub">O portêo de conferência e o roteiro seguem estas regras.</p>
   <div class="grid g3">
     <div class="card"><h3>📅 Quadro 0 cheio</h3><p>Data dd/mm/aaaa e o fato mais forte logo no primeiro quadro.</p></div>
-    <div class="card"><h3>📌 Fonte na tela</h3><p>Só entra fato que está na transcrição, com canal, data e título na tela.</p></div>
-    <div class="card"><h3>⚕️ Não substitui consulta</h3><p>"Não substitui consulta médica." em todo vídeo; dose, remédio ou dieta nunca viram instrução.</p></div>
+    <div class="card"><h3>📌 Fonte na tela</h3><p>Só entra fato que está na transcriçêo, com canal, data e título na tela.</p></div>
+    <div class="card"><h3>⚕️ Nêo substitui consulta</h3><p>"Nêo substitui consulta médica." em todo vídeo; dose, remédio ou dieta nunca viram instruçêo.</p></div>
     <div class="card"><h3>⚖️ Sem tomar lado</h3><p>Polêmica é o que ELES disseram; política sempre atribuída.</p></div>
     <div class="card"><h3>🗣️ Tom do Nei</h3><p>Fala no tom do Nei ("você"), com números e anos por extenso.</p></div>
-    <div class="card"><h3>📣 Fim com CTA</h3><p>Gancho de comentário e CTA de gestão de agentes de IA no inema.club.</p></div>
+    <div class="card"><h3>📣 Fim com CTA</h3><p>Gancho de comentário e CTA de gestêo de agentes de IA no inema.club.</p></div>
   </div>
 </div></section>
 
 <section id="exemplos"><div class="wrap">
   <span class="chip">Exemplo</span>
   <h2>Piloto de 10/10/2026</h2>
-  <p class="sub">Dois quadros do primeiro vídeo do saudeviral (edição <code>edicoes/2026-10-10-diario</code>).</p>
+  <p class="sub">Dois quadros do primeiro vídeo do saudeviral (ediçêo <code>edicoes/2026-10-10-diario</code>).</p>
   <div class="ex" style="max-width:760px;margin:0 auto">
     <figure><img src="assets/q_0.jpg" alt="Quadro de abertura do piloto do saudeviral" loading="lazy"><figcaption>Quadro 0: data, o fato mais forte e as miniaturas dos vídeos citados.</figcaption></figure>
     <figure><img src="assets/q_meio.jpg" alt="Quadro do meio do piloto, com a fonte no rodapé" loading="lazy"><figcaption>Uma cena do meio, com a fonte (canal, data e título) no rodapé.</figcaption></figure>
@@ -272,7 +272,7 @@
 <footer>
   <div class="wrap">
     <div class="pill">yt-dlp + Whisper</div><div class="pill">Claude Code</div><div class="pill">Playwright + ffmpeg</div><div class="pill">HeyGen (estúdio)</div>
-    <p style="margin-top:18px">saudeviral · não substitui consulta médica · conteúdo citado pertence aos canais de origem · licença MIT ·
+    <p style="margin-top:18px">saudeviral · nêo substitui consulta médica · conteúdo citado pertence aos canais de origem · licença MIT ·
       <a href="https://github.com/inematds/saudeviral">inematds/saudeviral</a> ·
       <a href="https://inema.club">INEMA.CLUB</a></p>
   </div>

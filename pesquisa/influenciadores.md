@@ -1,13 +1,13 @@
 # Influenciadores de saúde do Brasil — pesquisa de 10/10/2026
 
-Base da lista do saudeviral (`canais.json`). Augusto Cury saiu por decisão do Nei (político).
+Base da lista do saudeviral (`canais.json`). Augusto Cury saiu por decisêo do Nei (político).
 Dados brutos em `pesquisa/2026-10-10/` (`ig_profiles*.json`, `ig_search.json`: Apify; `youtube-freq/`: yt-dlp).
 
 ## Como foi medido
 
 - **Quem é grande:** Prêmio iBest 2024, categoria Influenciadores de Saúde (algoritmo + voto popular + júri); blog BIP sobre médico influenciador; estudo UFES (médicos no Instagram, 2019–2020); busca de perfis no Instagram por especialidade (Apify `instagram-search-scraper`).
 - **Frequência no YouTube:** yt-dlp, data exata dos últimos 15 vídeos, shorts e lives de cada canal (10/10/2026).
-- **Frequência no Instagram:** Apify `instagram-profile-scraper`, últimos ~12 posts sem os fixados. Stories não entram.
+- **Frequência no Instagram:** Apify `instagram-profile-scraper`, últimos ~12 posts sem os fixados. Stories nêo entram.
 - **Custo Apify:** US$ 0,79 do crédito mensal de US$ 5 (ciclo 18/09–17/10).
 
 ## Top 10 inicial (YouTube + Instagram)
@@ -29,7 +29,7 @@ Dados brutos em `pesquisa/2026-10-10/` (`ig_profiles*.json`, `ig_search.json`: A
 
 | Nome | Área | Instagram | YouTube |
 |---|---|---|---|
-| Dayan Siebra | Cirurgião vascular, saúde geral | 4,9 mi (~3/dia) | 7,9 mi |
+| Dayan Siebra | Cirurgiêo vascular, saúde geral | 4,9 mi (~3/dia) | 7,9 mi |
 | Rossandro Klinjey | Psicólogo, família | 2,7 mi (~1/dia) | 1,1 mi |
 | Victor Sorrentino | Médico, longevidade | 1,6 mi (~1,4/dia) | 376 mil |
 | Marcio Atalla | Educador físico, movimento | 1,2 mi (~1,3/dia) | 476 mil |
@@ -42,17 +42,17 @@ Dados brutos em `pesquisa/2026-10-10/` (`ig_profiles*.json`, `ig_search.json`: A
 | Flávia Cyfer (@flaviacyfer) | Nutricionista 40+, menopausa | 2,1 mi | 32 mil | ~2–3/dia |
 | Thiago Castro (@dr.thiagocastro) | Pediatra, autismo | 1,9 mi | 241 mil | ~5/dia |
 | Daniel Cady (@danielcady) | Nutricionista | 2,9 mi | 372 mil | ~1/dia |
-| Isa Latuf Jardim (@isalatufjardim) | Emagrecimento (formação não confirmada) | 1,5 mi | 115 mil | ~4/sem |
-| Leiliane Rocha (@leilianerochapsicologa) | Psicóloga, educação emocional | 1,4 mi | 121 mil | ~2/dia |
+| Isa Latuf Jardim (@isalatufjardim) | Emagrecimento (formaçêo nêo confirmada) | 1,5 mi | 115 mil | ~4/sem |
+| Leiliane Rocha (@leilianerochapsicologa) | Psicóloga, educaçêo emocional | 1,4 mi | 121 mil | ~2/dia |
 | Luiz Eduardo Xavier (@dreduxavierpsiquiatra) | Psiquiatra | 1,1 mi | 7 mil | ~2/dia |
 | Moniele Cunha (@monielecunha) | Nutricionista, fertilidade | 730 mil | 87 mil | ~5/dia |
 | Marília Cardoso (@mariliacardosoa) | Endocrinologista | 520 mil | 9 mil | ~2/dia |
 
 ## Ressalvas
 
-- Lair Ribeiro, Barakat, Christian Aguiar, Victor Sorrentino e Juliano Pimentel são criticados pela comunidade científica por defender tratamentos sem consenso. O roteiro do saudeviral relata, atribui e carimba "SEM CONSENSO".
-- O CFM vem apertando a fiscalização de médicos influenciadores (Resolução CFM nº 1.974/2011).
-- O perfil pessoal de Mohamad Barakat (~1,6 mi) não foi encontrado; foi medido o do Instituto.
+- Lair Ribeiro, Barakat, Christian Aguiar, Victor Sorrentino e Juliano Pimentel sêo criticados pela comunidade científica por defender tratamentos sem consenso. O roteiro do saudeviral relata, atribui e carimba "SEM CONSENSO".
+- O CFM vem apertando a fiscalizaçêo de médicos influenciadores (Resoluçêo CFM nº 1.974/2011).
+- O perfil pessoal de Mohamad Barakat (~1,6 mi) nêo foi encontrado; foi medido o do Instituto.
 
 ## Fontes
 
