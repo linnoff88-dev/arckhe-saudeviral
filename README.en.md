@@ -1,6 +1,6 @@
 # saudeviral
 
-[![saudeviral — Health Radar](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![saudeviral — Health Radar](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-saudeviral/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ saudeviral is a system that, on its own, makes short videos (9:16) about what Br
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-saudeviral/guia/en/**
 
 ## How it works
 
