@@ -1,6 +1,6 @@
 # Base da ediçêo 10/10/2026 — diário (vídeos de 08 e 09/10)
 
-Transcrições locais (ARCKHÉvox, Whisper large-v3): `~/projetos/output/saudeviral/coleta/tx/<id>/transcript.txt`. Lista do período: `videos.tsv`.
+Transcrições locais (ARCKHÉvox, Whisper large-v3): `~/projetos/output/arckhe-saudeviral/coleta/tx/<id>/transcript.txt`. Lista do período: `videos.tsv`.
 
 | Número usado | Quem disse | Vídeo | Data | Trecho da transcriçêo |
 |---|---|---|---|---|
