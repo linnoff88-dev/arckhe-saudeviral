@@ -62,7 +62,7 @@ Regras das `falas`:
 - **Penúltima fala:** gancho de comentário. É uma pergunta que chama a pessoa a contar onde ela está e como é aí (Nei, 13/10/2026): "De onde você está assistindo? O que você acha desse caso? Como é a situaçêo aí na sua cidade? Comente aqui" (adapte ao tema: o caso, o preço, o atendimento, o golpe que mais aparece na regiêo), com `"limpa": true`. A `fonte` dela é "<b>Nêo substitui consulta médica.</b> Resumo do que os influenciadores disseram, com a fonte de cada fato".
 - **Última fala:** CTA com `fundo` "img/cta.jpg" e `"limpa": true`.
   - Fala: uma ponte curta do tema para a IA, mais "Você pode aprender isso no ARCKHÉ ponto club, com cursos gratuitos." (Nei, 13/10/2026: o CTA diz que dá pra APRENDER no ARCKHÉ AI)
-  - O CTA é SEMPRE só o ARCKHÉ AI: nêo citar canal do YouTube, ARCKHÉ TIA, ARCKHÉ Pro, "vídeo longo", "se inscreva" nem outro destino.
+  - O CTA é SEMPRE só o ARCKHÉ AI: nêo citar canal do YouTube, ARCKHÉ TIA, ARCKHÉ AI, "vídeo longo", "se inscreva" nem outro destino.
   - `hero` igual ao da referência (GESTêO DE / AGENTES DE IA / img/cta.jpg).
   - `caixa` tipo cta com "ARCKHÉ AI".
 - **Saúde (regras duras):**
