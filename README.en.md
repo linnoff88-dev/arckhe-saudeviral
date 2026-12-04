@@ -1,12 +1,12 @@
 # saudeviral
 
-[![saudeviral — Health Radar](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-saudeviral/guia/en/)
+[![saudeviral — Health Radar](https://linnoff88-dev.github.io/arckhe-saudeviral/guia/)](https://linnoff88-dev.github.io/arckhe-saudeviral/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## What it is
 
-saudeviral is a system that, on its own, makes short videos (9:16) about what Brazil's biggest health influencers said in their videos: the doctors, nutritionists and psychologists with the largest audiences. It watches the YouTube videos through transcription, picks out the facts, numbers and controversies, and builds a video with big animated numbers, the source of every data point on screen and Nei commenting (avatar). Everything is reported and attributed, and anything without medical consensus gets a "NO CONSENSUS" stamp. It does not replace a medical consultation. It runs on a computer with a GPU, using the Claude Code and HeyGen subscriptions. It is the sibling of [finviral](https://github.com/linnoff88-dev/finviral) (same engine, different topic).
+saudeviral is a system that, on its own, makes short videos (9:16) about what Brazil's biggest health influencers said in their videos: the doctors, nutritionists and psychologists with the largest audiences. It watches the YouTube videos through transcription, picks out the facts, numbers and controversies, and builds a video with big animated numbers, the source of every data point on screen and Nei commenting (avatar). Everything is reported and attributed, and anything without medical consensus gets a "NO CONSENSUS" stamp. It does not replace a medical consultation. It runs on a computer with a GPU, using the Claude Code and HeyGen subscriptions. It is the sibling of [finviral](https://github.com/linnoff88-dev/arckhe-finviral) (same engine, different topic).
 
 ## 📖 User guide
 
